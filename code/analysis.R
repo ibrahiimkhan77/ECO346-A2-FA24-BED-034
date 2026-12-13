@@ -200,7 +200,7 @@ stopifnot(n_distinct(panel$countrycode) == 141)
 # ---------------------------------------------------------------------------
 # Q3. One country, four views
 # ---------------------------------------------------------------------------
-base_year <- 1950    # CHOOSE YOUR OWN base year and be ready to justify it
+base_year <- 1950    #first year of the series
 
 focus_df <- panel %>%
   filter(countrycode == focus) %>%
