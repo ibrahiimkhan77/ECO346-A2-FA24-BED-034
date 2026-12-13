@@ -275,8 +275,9 @@ fig4a <- ggplot() +
   geom_text_repel(data = end_df, aes(year, gdppc, label = country, colour = country),
                   hjust = 0, nudge_x = 1, direction = "y", xlim = c(2023, NA),
                   segment.size = 0.2, show.legend = FALSE) +
-  scale_y_log10() +
-  scale_x_continuous(expand = expansion(mult = c(0.01, 0.22))) +
+  scale_y_log10(labels = scales::label_comma()) +
+  scale_x_continuous(breaks = seq(1950, 2020, 10),
+                     expand = expansion(mult = c(0.01, 0.22))) +
   scale_colour_manual(values = my_colors_named, guide = "none") +
   labs(title = "GDP per capita, 141 countries, 1950-2022",
        x = NULL, y = "GDP per capita (log scale)") +
